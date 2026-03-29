@@ -9,7 +9,7 @@ const Header: React.FC = () => (
         <p>ATS RESUME ANALYZER</p>
       </div>
     </div>
-    <div className="badge">v2.0 · Powered by Claude</div>
+    <div className="badge">Powered by Ai</div>
   </header>
 );
 
